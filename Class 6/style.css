@@ -1,0 +1,12 @@
+ a,p{
+    background-color: blue;
+    color: white;
+ }
+h2#heading-1{
+    background-color: yellow;
+}
+a.ref-group{
+    background-color: pink;
+    color: black;
+} 
+ 
