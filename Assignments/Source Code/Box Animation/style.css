@@ -1,0 +1,54 @@
+body {
+    margin: 0;
+    height: 100vh;
+    background-color: #cceeff;  
+    position: relative;
+}
+
+ 
+.box {
+    width: 150px;
+    height: 150px;
+    position: absolute;
+    top: 50%;                           
+    transform: translateY(-50%);
+    color: white;
+    font-size: 20px;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+ 
+.left {
+    background-color: #ff6b6b;
+    left: 0;                            
+    animation: moveLeft 4s ease-in-out forwards;
+    animation-delay: 1s;               
+}
+
+ 
+.right {
+    background-color: #4d96ff;
+    right: 0;                           
+    animation: moveRight 4s ease-in-out forwards;
+    animation-delay: 1s;               
+}
+
+ 
+@keyframes moveLeft {
+    to {
+        left: 50%;
+        transform: translate(-50%, -50%);
+        background-color: #6a1b9a;
+    }
+}
+
+@keyframes moveRight {
+    to {
+        right: 50%;
+        transform: translate(50%, -50%);
+        background-color: #6a1b9a;
+    }
+}
